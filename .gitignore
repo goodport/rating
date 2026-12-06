@@ -5,3 +5,7 @@ composer.lock
 tests/database.sqlite
 /.kilo/
 /.gigacode/
+/kilo.json
+/.agents/
+/.opencode/
+/opencode.json
